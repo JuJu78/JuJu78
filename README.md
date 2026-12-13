@@ -27,7 +27,7 @@ Je suis consultant [SEO IA](https://juju78.github.io/consultant-generative-engin
 ## 📣 Me contacter
 - [Mon site web](https://julien-gourdon.fr)
 - [LinkedIn](https://www.linkedin.com/in/juliengourdon/)
-- Mail : julien.gourdon@outlook
+- Mail : julien.gourdon@outlook.com
 
 ---
 
